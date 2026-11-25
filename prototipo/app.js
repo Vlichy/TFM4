@@ -3,7 +3,6 @@ import { loadHistory } from "./datos.js";
 const $ = id => document.getElementById(id);
 const form = $("booking");
 const inputs = form.elements;
-const formatter = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 1 });
 const integer = new Intl.NumberFormat("es-ES", { useGrouping: "always" });
 const labelPartition = { prueba: "Prueba", validacion: "Validación" };
 const pageSize = 10;
@@ -89,14 +88,14 @@ function clearResult(message = "Selecciona una reserva del histórico para ver l
 }
 
 function showResult(record) {
-  const score = formatter.format(record.score * 100) + " %";
+  const score = Math.round(Math.round(record.score * 1000) / 10) + " de 100 en riesgo";
   const priority = record.priority ? "Prioridad alta" : "Fuera del cupo";
   $("result-source").textContent = "Reserva " + record.id;
   $("score").textContent = score;
   $("score-bar").value = record.score;
   $("priority").textContent = priority;
   $("priority-box").classList.toggle("outside", !record.priority);
-  $("rank").textContent = "Posición " + integer.format(record.rank) + " de " + integer.format(record.size) + " · Cupo del 20 %";
+  $("rank").textContent = "Posición " + integer.format(record.rank) + " de " + integer.format(record.size) + " · Cupo del 20 % de este lote histórico";
   $("batch").textContent = labelPartition[record.partition] + " · " + record.month + " · Ambos hoteles";
   const actions = record.priority
     ? ["Revisar los plazos y las condiciones de cancelación.", "Valorar una confirmación manual con el equipo de Reservas."]
@@ -108,7 +107,7 @@ function showResult(record) {
   }));
   $("no-result").hidden = true;
   $("result-data").hidden = false;
-  $("result-live").textContent = "Reserva " + record.id + ". Estimación sin calibrar " + score + ". " + priority + ".";
+  $("result-live").textContent = "Reserva " + record.id + ". " + priority + ". " + score + ". Sirve para ordenar qué reservas revisar primero. Puntuación sin calibrar.";
 }
 
 function selectRecord(record) {
@@ -174,7 +173,7 @@ function filteredRecords() {
 function historyRow(record) {
   const row = document.createElement("tr");
   const date = record.arrival.split("-").reverse().join("/");
-  const values = [record.id, record.hotel, date, labelPartition[record.partition], formatter.format(record.score * 100) + " %"];
+  const values = [record.id, record.hotel, date, labelPartition[record.partition], Math.round(Math.round(record.score * 1000) / 10) + " / 100"];
   for (const value of values) row.insertCell().textContent = value;
   const pill = document.createElement("span");
   pill.className = "pill " + (record.priority ? "high" : "neutral");

@@ -90,3 +90,5 @@ td button{padding:4px 10px;min-height:33px}
 @media(max-width:900px){.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.eval-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.shell{width:calc(100% - 28px)}.top-inner{flex-direction:column;align-items:flex-start;padding-block:12px;gap:5px}.top nav a{padding:7px 10px}.hero,.home-grid{grid-template-columns:1fr}.fields,.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.main{padding-top:19px}.hero{gap:18px}}
 @media(max-width:345px){.fields,.filters{grid-template-columns:1fr}}
+
+.score{font-size:clamp(1.7rem,3.1vw,2.7rem);letter-spacing:-.035em}

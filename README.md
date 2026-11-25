@@ -22,7 +22,7 @@ Prototipo de la Entrega 04 de Evolve Academy para consultar el riesgo de cancela
 ## Recorrido de prueba
 
 1. Desde **Inicio**, entra en **Histórico**. Busca el ID `116617`. También puedes combinar hotel, partición, mes de alta estimada y prioridad.
-2. Pulsa **Abrir**. La ficha carga los datos reales, una estimación sin calibrar del **90,5 %** y prioridad alta, posición **1 de 7.869** en el lote de prueba de enero de 2017.
+2. Pulsa **Abrir**. La ficha carga los datos reales, **Prioridad alta** en primer lugar y **91 de 100 en riesgo**, una puntuación sin calibrar que permite ordenar qué reservas revisar primero, posición **1 de 7.869** en el lote de prueba de enero de 2017. El cupo del 20 % corresponde a ese lote histórico.
 3. Cambia la antelación a `-1` y pulsa **Validar datos**. El resultado guardado desaparece y el formulario indica el error junto al campo.
 4. Recupera la ficha desde el histórico o introduce los datos de otra reserva para validar el formulario. La predicción de reservas nuevas aparece desactivada hasta integrar el pipeline.
 

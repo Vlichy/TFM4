@@ -72,12 +72,12 @@
             <p id="model-state" class="muted">Modelo sin conectar. La evaluación de reservas nuevas está desactivada.</p>
           </div>
           <div id="result-data" hidden>
-            <p class="muted">Probabilidad de cancelación estimada</p>
-            <strong class="score" id="score"></strong>
-            <meter id="score-bar" min="0" max="1" aria-label="Estimación de cancelación"></meter>
-            <div class="scale"><span>0 %</span><span>100 %</span></div>
-            <p class="calibration">Estimación sin calibrar. Interprétala como una puntuación de riesgo.</p>
             <div id="priority-box" class="priority"><strong id="priority"></strong><p id="rank"></p><p id="batch"></p></div>
+            <p class="muted">Puntuación de riesgo</p>
+            <strong class="score" id="score"></strong>
+            <meter id="score-bar" min="0" max="1" aria-label="Puntuación de riesgo"></meter>
+            <div class="scale"><span>0</span><span>100</span></div>
+            <p class="calibration">Sirve para ordenar qué reservas revisar primero. Puntuación sin calibrar como probabilidad individual.</p>
             <div class="recommendations"><h3>Acciones preventivas</h3><p class="muted">Orientaciones de seguimiento para Revenue Management.</p><ul id="recommendations"></ul></div>
           </div>
           <p id="result-live" class="sr-only" role="status"></p>
@@ -97,7 +97,7 @@
         </fieldset>
         <p id="history-status" role="status"></p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Tabla de resultados históricos">
-          <table><caption class="sr-only">Resultados ordenados de mayor a menor estimación</caption><thead><tr><th scope="col">Reserva</th><th scope="col">Hotel</th><th scope="col">Llegada</th><th scope="col">Partición</th><th scope="col">Estimación</th><th scope="col">Prioridad</th><th scope="col">Ficha</th></tr></thead><tbody id="history-rows"></tbody></table>
+          <table><caption class="sr-only">Resultados ordenados de mayor a menor estimación</caption><thead><tr><th scope="col">Reserva</th><th scope="col">Hotel</th><th scope="col">Llegada</th><th scope="col">Partición</th><th scope="col">Riesgo (0–100)</th><th scope="col">Prioridad</th><th scope="col">Ficha</th></tr></thead><tbody id="history-rows"></tbody></table>
         </div>
         <div id="pager" class="pagination" hidden><button type="button" id="previous" class="secondary">Anterior</button><span id="page-info"></span><button type="button" id="next" class="secondary">Siguiente</button></div>
       </article>
