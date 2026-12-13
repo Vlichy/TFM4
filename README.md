@@ -1,5 +1,7 @@
 # Cancelaciones hoteleras · Guía para la defensa
 
+**[Descargar el vídeo de la defensa de Pablo Valverde (MP4, 21,7 MB)](https://raw.githubusercontent.com/Vlichy/TFM4/main/Proyecto%20Final%20Pablo%20Valverde.mp4)**
+
 1. **Datos**. [TFM2 · CSV original y preparado](https://github.com/Vlichy/TFM2/tree/main/data).
 2. **Modelo**. [TMF3 · entrenamiento y evaluación](https://github.com/Vlichy/TMF3/blob/main/src/machine_learning.py) y [simulación semanal](https://github.com/Vlichy/TMF3/blob/main/src/persistent_queue.py).
 3. **Demo**. Descarga y descomprime este repositorio. Abre [prototipo/cola.html](prototipo/cola.html) en el navegador para mostrar la cola sin instalar nada. Para explorar fichas, inicia el servidor indicado abajo y abre Inicio → Histórico → 116617.
