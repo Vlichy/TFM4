@@ -30,9 +30,9 @@
       <div class="hero">
         <div>
           <p class="eyebrow">REVENUE MANAGEMENT · ANÁLISIS DE RESERVAS</p>
-          <h1 id="home-title" tabindex="-1">Riesgo de<br>cancelación</h1>
-          <p>Consulta reservas históricas y revisa cuáles quedaron dentro del cupo de seguimiento antes de la llegada.</p>
-          <div class="actions"><a class="primary" href="#historico">Explorar histórico <span aria-hidden="true">→</span></a><a class="secondary light" href="#evaluacion">Abrir formulario</a></div>
+          <h1 id="home-title" tabindex="-1">Prioridad de<br>seguimiento</h1>
+          <p>Consulta puntuaciones ya calculadas. Sirven para ordenar las llamadas. Un 91/100 no significa un 91 % de probabilidad de cancelar. El formulario solo valida datos.</p>
+          <div class="actions"><a class="primary" href="cola.html">Ver cola del lunes</a><a class="secondary light" href="#historico">Explorar histórico <span aria-hidden="true">→</span></a><a class="secondary light" href="#evaluacion">Abrir formulario</a></div>
         </div>
         <aside class="summary" aria-labelledby="summary-title">
           <h2 id="summary-title">Datos de la Entrega 03</h2>
@@ -73,9 +73,9 @@
           </div>
           <div id="result-data" hidden>
             <div id="priority-box" class="priority"><strong id="priority"></strong><p id="rank"></p><p id="batch"></p></div>
-            <p class="muted">Puntuación de riesgo</p>
+            <p class="muted">Puntuación de prioridad:</p>
             <strong class="score" id="score"></strong>
-            <meter id="score-bar" min="0" max="1" aria-label="Puntuación de riesgo"></meter>
+            <meter id="score-bar" min="0" max="1" aria-label="Puntuación de prioridad"></meter>
             <div class="scale"><span>0</span><span>100</span></div>
             <p class="calibration">Sirve para ordenar qué reservas revisar primero. Puntuación sin calibrar como probabilidad individual.</p>
             <div class="recommendations"><h3>Acciones preventivas</h3><p class="muted">Orientaciones de seguimiento para Revenue Management.</p><ul id="recommendations"></ul></div>
@@ -97,7 +97,7 @@
         </fieldset>
         <p id="history-status" role="status"></p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Tabla de resultados históricos">
-          <table><caption class="sr-only">Resultados ordenados de mayor a menor estimación</caption><thead><tr><th scope="col">Reserva</th><th scope="col">Hotel</th><th scope="col">Llegada</th><th scope="col">Partición</th><th scope="col">Riesgo (0–100)</th><th scope="col">Prioridad</th><th scope="col">Ficha</th></tr></thead><tbody id="history-rows"></tbody></table>
+          <table><caption class="sr-only">Resultados ordenados de mayor a menor estimación</caption><thead><tr><th scope="col">Reserva</th><th scope="col">Hotel</th><th scope="col">Llegada</th><th scope="col">Partición</th><th scope="col">Puntuación de prioridad</th><th scope="col">Prioridad</th><th scope="col">Ficha</th></tr></thead><tbody id="history-rows"></tbody></table>
         </div>
         <div id="pager" class="pagination" hidden><button type="button" id="previous" class="secondary">Anterior</button><span id="page-info"></span><button type="button" id="next" class="secondary">Siguiente</button></div>
       </article>

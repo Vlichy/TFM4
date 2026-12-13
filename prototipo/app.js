@@ -88,7 +88,7 @@ function clearResult(message = "Selecciona una reserva del histórico para ver l
 }
 
 function showResult(record) {
-  const score = Math.round(Math.round(record.score * 1000) / 10) + " de 100 en riesgo";
+  const score = Math.round(Math.round(record.score * 1000) / 10) + "/100";
   const priority = record.priority ? "Prioridad alta" : "Fuera del cupo";
   $("result-source").textContent = "Reserva " + record.id;
   $("score").textContent = score;
@@ -173,7 +173,7 @@ function filteredRecords() {
 function historyRow(record) {
   const row = document.createElement("tr");
   const date = record.arrival.split("-").reverse().join("/");
-  const values = [record.id, record.hotel, date, labelPartition[record.partition], Math.round(Math.round(record.score * 1000) / 10) + " / 100"];
+  const values = [record.id, record.hotel, date, labelPartition[record.partition], Math.round(Math.round(record.score * 1000) / 10) + "/100"];
   for (const value of values) row.insertCell().textContent = value;
   const pill = document.createElement("span");
   pill.className = "pill " + (record.priority ? "high" : "neutral");
